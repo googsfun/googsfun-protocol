@@ -1,0 +1,38 @@
+/*
+  Palette provenance: every literal below was sampled from a Googs image file. Nothing is invented.
+    --c-green      brand/LOGO GOOGS PNG.png, square background (95.6% of pixels)
+    --c-yellow     brand/LOGO GOOGS PNG.png, wordmark fill (4.1%)
+    --c-yellow-lit brand/LOGO GOOGS PNG...png, wordmark highlight pixels
+    --c-deep       reference/GOOGS 1.jpg.jpeg, Googs slide backdrop shadow (20.8%)
+    --c-forest     reference/GOOGS 1.jpg.jpeg, Googs slide backdrop mid tone (21.1%)
+    --c-leaf       reference/GOOGS 1.jpg.jpeg, Googs slide backdrop light (4.4%)
+    --c-white      reference/GOOGS 1.jpg.jpeg, Googs slide body text
+  All other shades are color-mix() of these.
+*/
+:root {
+  --c-green: #22433c;
+  --c-yellow: #fac202;
+  --c-yellow-lit: #fed006;
+  --c-deep: #013327;
+  --c-forest: #094a36;
+  --c-leaf: #197858;
+  --c-white: #ffffff;
+
+  --color-accent: var(--c-yellow);
+  --color-accent-hover: var(--c-yellow-lit);
+  --color-accent-ink: var(--c-deep);
+  --color-side: var(--c-green);
+  --color-side-2: color-mix(in srgb, var(--c-green) 70%, var(--c-deep));
+  --color-side-hover: color-mix(in srgb, var(--c-green) 85%, var(--c-white));
+  --color-side-text: color-mix(in srgb, var(--c-white) 92%, var(--c-green));
+  --color-side-muted: color-mix(in srgb, var(--c-white) 68%, var(--c-green));
+  --color-paper: color-mix(in srgb, var(--c-white) 95%, var(--c-green));
+  --color-panel: var(--c-white);
+  --color-ink: color-mix(in srgb, var(--c-deep) 75%, var(--c-green));
+  --color-muted: color-mix(in srgb, var(--c-green) 78%, var(--c-white));
+  --color-line: color-mix(in srgb, var(--c-white) 85%, var(--c-green));
+  --color-stage: var(--c-deep);
+  --color-stage-text: color-mix(in srgb, var(--c-white) 86%, var(--c-leaf));
+  --color-link: var(--c-leaf);
+  --color-chip: color-mix(in srgb, var(--c-yellow) 22%, var(--c-white));
+}
